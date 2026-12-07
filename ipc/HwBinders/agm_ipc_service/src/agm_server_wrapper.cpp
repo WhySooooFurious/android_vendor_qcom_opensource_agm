@@ -72,6 +72,8 @@
 #include <hwbinder/IPCThreadState.h>
 #include <utils/ProcessCallStack.h>
 #include <cutils/properties.h>
+#include <vector>
+#include <utility>
 
 #define MAX_CACHE_SIZE 64
 #define NUM_GKV(x)                     (*((uint32_t *) x))
